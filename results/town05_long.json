@@ -1,0 +1,422 @@
+{
+    "_checkpoint": {
+        "global_record": {
+            "index": -1,
+            "infractions": {
+                "collisions_layout": 0.04085020961151928,
+                "collisions_pedestrian": 0.0,
+                "collisions_vehicle": 0.06469588633218604,
+                "outside_route_lanes": 0.03958556392892552,
+                "red_light": 0.1810287655837255,
+                "route_dev": 0.013187484042927139,
+                "route_timeout": 0.0,
+                "stop_infraction": 0.05153795474665157,
+                "vehicle_blocked": 0.07210813816086117
+            },
+            "meta": {
+                "exceptions": [
+                    [
+                        "RouteScenario_16",
+                        0,
+                        "Failed - Agent got blocked"
+                    ],
+                    [
+                        "RouteScenario_18",
+                        2,
+                        "Failed - Agent deviated from the route"
+                    ],
+                    [
+                        "RouteScenario_19",
+                        3,
+                        "Failed - Agent got blocked"
+                    ],
+                    [
+                        "RouteScenario_20",
+                        4,
+                        "Failed - Agent got blocked"
+                    ],
+                    [
+                        "RouteScenario_24",
+                        8,
+                        "Failed - Agent got blocked"
+                    ]
+                ]
+            },
+            "route_id": -1,
+            "scores": {
+                "score_composed": 31.047169804735194,
+                "score_penalty": 0.4363834042402286,
+                "score_route": 73.64782413087502
+            },
+            "status": "Failed"
+        },
+        "progress": [
+            10,
+            10
+        ],
+        "records": [
+            {
+                "index": 0,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [],
+                    "outside_route_lanes": [],
+                    "red_light": [
+                        "Agent ran a red light 3380 at (x=-61.15, y=-78.1, z=0.0)",
+                        "Agent ran a red light 3387 at (x=-139.35, y=-10.3, z=0.0)"
+                    ],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": [
+                        "Agent got blocked at (x=-191.29, y=-113.393, z=0.057)"
+                    ]
+                },
+                "meta": {
+                    "duration_game": 415.0000061839819,
+                    "duration_system": 1679.8376066684723,
+                    "route_length": 1071.0281341479306
+                },
+                "route_id": "RouteScenario_16",
+                "scores": {
+                    "score_composed": 19.04141803014874,
+                    "score_penalty": 0.48999999999999994,
+                    "score_route": 38.86003679622193
+                },
+                "status": "Failed - Agent got blocked"
+            },
+            {
+                "index": 1,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [],
+                    "outside_route_lanes": [],
+                    "red_light": [
+                        "Agent ran a red light 3659 at (x=17.25, y=177.4, z=0.0)"
+                    ],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": []
+                },
+                "meta": {
+                    "duration_game": 180.1500026844442,
+                    "duration_system": 682.8900663852692,
+                    "route_length": 862.4300893683893
+                },
+                "route_id": "RouteScenario_17",
+                "scores": {
+                    "score_composed": 70.0,
+                    "score_penalty": 0.7,
+                    "score_route": 100.0
+                },
+                "status": "Completed"
+            },
+            {
+                "index": 2,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2020 and id=4007 at (x=38.715, y=-93.258, z=0.002)",
+                        "Agent collided against object with type=vehicle.lincoln.mkz_2017 and id=3963 at (x=-180.018, y=-1.779, z=0.015)"
+                    ],
+                    "outside_route_lanes": [],
+                    "red_light": [],
+                    "route_dev": [
+                        "Agent deviated from the route at (x=-215.44, y=-4.029, z=0.002)"
+                    ],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": []
+                },
+                "meta": {
+                    "duration_game": 673.9000100418925,
+                    "duration_system": 2771.5678477287292,
+                    "route_length": 1018.1548091661475
+                },
+                "route_id": "RouteScenario_18",
+                "scores": {
+                    "score_composed": 26.81184726037726,
+                    "score_penalty": 0.36,
+                    "score_route": 74.47735350104794
+                },
+                "status": "Failed - Agent deviated from the route"
+            },
+            {
+                "index": 3,
+                "infractions": {
+                    "collisions_layout": [
+                        "Agent collided against object with type=static.fence and id=0 at (x=-110.558, y=212.67, z=8.232)",
+                        "Agent collided against object with type=static.fence and id=0 at (x=-107.564, y=212.477, z=8.196)"
+                    ],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 5.0 meters (0.56% of the completed route)"
+                    ],
+                    "red_light": [],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": [
+                        "Agent got blocked at (x=-106.673, y=212.238, z=8.191)"
+                    ]
+                },
+                "meta": {
+                    "duration_game": 388.70000579208136,
+                    "duration_system": 1411.5639250278473,
+                    "route_length": 1651.1240425772803
+                },
+                "route_id": "RouteScenario_19",
+                "scores": {
+                    "score_composed": 22.42370111391767,
+                    "score_penalty": 0.4201423561652563,
+                    "score_route": 53.371674588071436
+                },
+                "status": "Failed - Agent got blocked"
+            },
+            {
+                "index": 4,
+                "infractions": {
+                    "collisions_layout": [
+                        "Agent collided against object with type=static.wall and id=0 at (x=59.626, y=181.115, z=0.114)"
+                    ],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.nissan.patrol_2021 and id=4427 at (x=30.946, y=198.658, z=0.002)"
+                    ],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 5.312 meters (0.92% of the completed route)"
+                    ],
+                    "red_light": [
+                        "Agent ran a red light 4389 at (x=40.85, y=216.35, z=0.0)"
+                    ],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": [
+                        "Agent got blocked at (x=60.777, y=181.407, z=0.114)"
+                    ]
+                },
+                "meta": {
+                    "duration_game": 275.80000410974026,
+                    "duration_system": 1028.9406325817108,
+                    "route_length": 1247.5247794196757
+                },
+                "route_id": "RouteScenario_20",
+                "scores": {
+                    "score_composed": 11.942705543648392,
+                    "score_penalty": 0.2704839965211308,
+                    "score_route": 44.153094812451876
+                },
+                "status": "Failed - Agent got blocked"
+            },
+            {
+                "index": 5,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [],
+                    "outside_route_lanes": [],
+                    "red_light": [],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": []
+                },
+                "meta": {
+                    "duration_game": 387.2000057697296,
+                    "duration_system": 1593.4020674228668,
+                    "route_length": 531.0775144021973
+                },
+                "route_id": "RouteScenario_21",
+                "scores": {
+                    "score_composed": 100.0,
+                    "score_penalty": 1.0,
+                    "score_route": 100.0
+                },
+                "status": "Completed"
+            },
+            {
+                "index": 6,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.carlamotors.european_hgv and id=4931 at (x=-139.317, y=3.98, z=0.001)",
+                        "Agent collided against object with type=vehicle.carlamotors.european_hgv and id=4931 at (x=-136.334, y=4.372, z=-0.003)"
+                    ],
+                    "outside_route_lanes": [
+                        "Agent went outside its route lanes for about 4.687 meters (0.45% of the completed route)"
+                    ],
+                    "red_light": [
+                        "Agent ran a red light 4866 at (x=-179.35, y=12.45, z=0.0)",
+                        "Agent ran a red light 4849 at (x=-113.15, y=11.6, z=0.0)",
+                        "Agent ran a red light 4835 at (x=42.55, y=100.2, z=0.0)",
+                        "Agent ran a red light 4880 at (x=15.65, y=197.95, z=0.0)"
+                    ],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [
+                        "Agent ran a stop with id=4802 at (x=-268.994, y=18.56, z=0.0)"
+                    ],
+                    "vehicle_blocked": []
+                },
+                "meta": {
+                    "duration_game": 223.95000333711505,
+                    "duration_system": 891.728273153305,
+                    "route_length": 991.7588080369975
+                },
+                "route_id": "RouteScenario_22",
+                "scores": {
+                    "score_composed": 6.883968971589898,
+                    "score_penalty": 0.06883968971589897,
+                    "score_route": 100.0
+                },
+                "status": "Completed"
+            },
+            {
+                "index": 7,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [],
+                    "outside_route_lanes": [],
+                    "red_light": [
+                        "Agent ran a red light 5091 at (x=-139.35, y=-100.85, z=0.0)",
+                        "Agent ran a red light 5108 at (x=-139.8, y=77.85, z=0.0)",
+                        "Agent ran a red light 5090 at (x=-112.8, y=-101.3, z=0.0)",
+                        "Agent ran a red light 5111 at (x=-179.25, y=-9.7, z=0.0)"
+                    ],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [
+                        "Agent ran a stop with id=5032 at (x=-174.338, y=-91.53, z=0.0)",
+                        "Agent ran a stop with id=5048 at (x=-272.192, y=-15.06, z=0.0)"
+                    ],
+                    "vehicle_blocked": []
+                },
+                "meta": {
+                    "duration_game": 544.5000081136823,
+                    "duration_system": 2252.1368205547333,
+                    "route_length": 1271.9079656924944
+                },
+                "route_id": "RouteScenario_23",
+                "scores": {
+                    "score_composed": 15.366399999999997,
+                    "score_penalty": 0.15366399999999997,
+                    "score_route": 100.0
+                },
+                "status": "Completed"
+            },
+            {
+                "index": 8,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [],
+                    "outside_route_lanes": [],
+                    "red_light": [
+                        "Agent ran a red light 5339 at (x=-139.35, y=-10.3, z=0.0)"
+                    ],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": [
+                        "Agent got blocked at (x=-52.886, y=-108.818, z=0.057)"
+                    ]
+                },
+                "meta": {
+                    "duration_game": 727.8000108450651,
+                    "duration_system": 2992.2496194839478,
+                    "route_length": 2101.2027349873474
+                },
+                "route_id": "RouteScenario_24",
+                "scores": {
+                    "score_composed": 17.931257127669944,
+                    "score_penalty": 0.7,
+                    "score_route": 25.616081610957064
+                },
+                "status": "Failed - Agent got blocked"
+            },
+            {
+                "index": 9,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [],
+                    "outside_route_lanes": [],
+                    "red_light": [
+                        "Agent ran a red light 5600 at (x=18.6, y=79.75, z=0.0)",
+                        "Agent ran a red light 5593 at (x=-112.3, y=101.1, z=0.0)"
+                    ],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [
+                        "Agent ran a stop with id=5536 at (x=-256.469, y=-0.304, z=0.0)",
+                        "Agent ran a stop with id=5536 at (x=-256.469, y=-0.304, z=0.0)",
+                        "Agent ran a stop with id=5517 at (x=-203.848, y=-88.267, z=0.0)",
+                        "Agent ran a stop with id=5529 at (x=-191.549, y=73.474, z=0.055)"
+                    ],
+                    "vehicle_blocked": []
+                },
+                "meta": {
+                    "duration_game": 493.0500073470175,
+                    "duration_system": 1981.1100854873657,
+                    "route_length": 1554.57833961516
+                },
+                "route_id": "RouteScenario_25",
+                "scores": {
+                    "score_composed": 20.0704,
+                    "score_penalty": 0.200704,
+                    "score_route": 100.0
+                },
+                "status": "Completed"
+            }
+        ]
+    },
+    "eligible": true,
+    "entry_status": "Finished with agent errors",
+    "labels": [
+        "Avg. driving score",
+        "Avg. route completion",
+        "Avg. infraction penalty",
+        "Collisions with pedestrians",
+        "Collisions with vehicles",
+        "Collisions with layout",
+        "Red lights infractions",
+        "Stop sign infractions",
+        "Off-road infractions",
+        "Route deviations",
+        "Route timeouts",
+        "Agent blocked"
+    ],
+    "sensors": [
+        "carla_camera",
+        "carla_camera",
+        "carla_camera",
+        "carla_camera",
+        "carla_camera",
+        "carla_lidar",
+        "carla_imu",
+        "carla_gnss",
+        "carla_speedometer"
+    ],
+    "values": [
+        "31.047",
+        "73.648",
+        "0.436",
+        "0.000",
+        "0.065",
+        "0.041",
+        "0.181",
+        "0.052",
+        "0.040",
+        "0.013",
+        "0.000",
+        "0.072"
+    ]
+}

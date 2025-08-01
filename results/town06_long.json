@@ -1,0 +1,416 @@
+{
+    "_checkpoint": {
+        "global_record": {
+            "index": -1,
+            "infractions": {
+                "collisions_layout": 0.0,
+                "collisions_pedestrian": 0.09642354764201881,
+                "collisions_vehicle": 0.039863149411444115,
+                "outside_route_lanes": 0.0,
+                "red_light": 0.0,
+                "route_dev": 0.0,
+                "route_timeout": 0.0,
+                "stop_infraction": 0.0,
+                "vehicle_blocked": 0.006204407678061844
+            },
+            "meta": {
+                "exceptions": [
+                    [
+                        "RouteScenario_40",
+                        0,
+                        "Completed"
+                    ],
+                    [
+                        "RouteScenario_41",
+                        1,
+                        "Completed"
+                    ],
+                    [
+                        "RouteScenario_42",
+                        2,
+                        "Completed"
+                    ],
+                    [
+                        "RouteScenario_43",
+                        3,
+                        "Completed"
+                    ],
+                    [
+                        "RouteScenario_44",
+                        4,
+                        "Completed"
+                    ],
+                    [
+                        "RouteScenario_46",
+                        6,
+                        "Failed - Agent got blocked"
+                    ]
+                ]
+            },
+            "route_id": -1,
+            "scores": {
+                "score_composed": 32.27507469931241,
+                "score_penalty": 0.32816249999999997,
+                "score_route": 95.67059759449927
+            },
+            "status": "Failed"
+        },
+        "progress": [
+            10,
+            10
+        ],
+        "records": [
+            {
+                "index": 0,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [],
+                    "outside_route_lanes": [],
+                    "red_light": [],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": []
+                },
+                "meta": {
+                    "duration_game": 414.70000617951155,
+                    "duration_system": 1662.5137264728546,
+                    "route_length": 1129.3702320707187
+                },
+                "route_id": "RouteScenario_40",
+                "scores": {
+                    "score_composed": 100.0,
+                    "score_penalty": 1.0,
+                    "score_route": 100.0
+                },
+                "status": "Completed"
+            },
+            {
+                "index": 1,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.diamondback.century and id=3045 at (x=141.353, y=5.202, z=0.002)",
+                        "Agent collided against object with type=vehicle.nissan.patrol and id=3082 at (x=83.63, y=-16.247, z=0.002)",
+                        "Agent collided against object with type=vehicle.nissan.patrol and id=3082 at (x=80.627, y=-16.556, z=-0.0)"
+                    ],
+                    "outside_route_lanes": [],
+                    "red_light": [],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": []
+                },
+                "meta": {
+                    "duration_game": 462.6500068940222,
+                    "duration_system": 1796.787873506546,
+                    "route_length": 1760.0511982281962
+                },
+                "route_id": "RouteScenario_41",
+                "scores": {
+                    "score_composed": 21.6,
+                    "score_penalty": 0.216,
+                    "score_route": 100.0
+                },
+                "status": "Completed"
+            },
+            {
+                "index": 2,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [
+                        "Agent collided against object with type=walker.pedestrian.0026 and id=3424 at (x=349.89, y=248.144, z=0.002)",
+                        "Agent collided against object with type=walker.pedestrian.0043 and id=3362 at (x=668.276, y=167.87, z=0.002)",
+                        "Agent collided against object with type=walker.pedestrian.0008 and id=3456 at (x=484.462, y=-13.986, z=0.002)",
+                        "Agent collided against object with type=walker.pedestrian.0034 and id=3370 at (x=436.873, y=-14.025, z=0.002)",
+                        "Agent collided against object with type=walker.pedestrian.0001 and id=3355 at (x=170.835, y=-20.062, z=0.002)"
+                    ],
+                    "collisions_vehicle": [],
+                    "outside_route_lanes": [],
+                    "red_light": [],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": []
+                },
+                "meta": {
+                    "duration_game": 407.5000060722232,
+                    "duration_system": 1525.479078054428,
+                    "route_length": 2307.3433949640394
+                },
+                "route_id": "RouteScenario_42",
+                "scores": {
+                    "score_composed": 3.125,
+                    "score_penalty": 0.03125,
+                    "score_route": 100.0
+                },
+                "status": "Completed"
+            },
+            {
+                "index": 3,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [
+                        "Agent collided against object with type=walker.pedestrian.0032 and id=3754 at (x=-363.442, y=81.202, z=0.002)"
+                    ],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.toyota.prius and id=3843 at (x=-368.307, y=191.127, z=0.002)"
+                    ],
+                    "outside_route_lanes": [],
+                    "red_light": [],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": []
+                },
+                "meta": {
+                    "duration_game": 284.7000042423606,
+                    "duration_system": 1052.1762311458588,
+                    "route_length": 1442.0284797737672
+                },
+                "route_id": "RouteScenario_43",
+                "scores": {
+                    "score_composed": 30.0,
+                    "score_penalty": 0.3,
+                    "score_route": 100.0
+                },
+                "status": "Completed"
+            },
+            {
+                "index": 4,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [
+                        "Agent collided against object with type=walker.pedestrian.0034 and id=4083 at (x=442.215, y=-14.042, z=0.002)"
+                    ],
+                    "collisions_vehicle": [],
+                    "outside_route_lanes": [],
+                    "red_light": [],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": []
+                },
+                "meta": {
+                    "duration_game": 419.60000625252724,
+                    "duration_system": 1686.5578031539917,
+                    "route_length": 1687.2932806721462
+                },
+                "route_id": "RouteScenario_44",
+                "scores": {
+                    "score_composed": 50.0,
+                    "score_penalty": 0.5,
+                    "score_route": 100.0
+                },
+                "status": "Completed"
+            },
+            {
+                "index": 5,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [
+                        "Agent collided against object with type=walker.pedestrian.0034 and id=132 at (x=-3.183, y=215.926, z=0.002)"
+                    ],
+                    "collisions_vehicle": [],
+                    "outside_route_lanes": [],
+                    "red_light": [],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": []
+                },
+                "meta": {
+                    "duration_game": 468.70000698417425,
+                    "duration_system": 1816.2594738006592,
+                    "route_length": 1859.3830591426963
+                },
+                "route_id": "RouteScenario_45",
+                "scores": {
+                    "score_composed": 50.0,
+                    "score_penalty": 0.5,
+                    "score_route": 100.0
+                },
+                "status": "Completed"
+            },
+            {
+                "index": 6,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [
+                        "Agent collided against object with type=walker.pedestrian.0026 and id=488 at (x=447.629, y=-14.056, z=0.002)",
+                        "Agent collided against object with type=walker.pedestrian.0026 and id=484 at (x=428.454, y=-13.993, z=0.002)",
+                        "Agent collided against object with type=walker.pedestrian.0045 and id=469 at (x=282.585, y=-13.463, z=0.002)"
+                    ],
+                    "collisions_vehicle": [],
+                    "outside_route_lanes": [],
+                    "red_light": [],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": [
+                        "Agent got blocked at (x=638.942, y=41.654, z=0.002)"
+                    ]
+                },
+                "meta": {
+                    "duration_game": 554.5000082626939,
+                    "duration_system": 2293.462150812149,
+                    "route_length": 2842.3060799458217
+                },
+                "route_id": "RouteScenario_46",
+                "scores": {
+                    "score_composed": 7.088246993124091,
+                    "score_penalty": 0.125,
+                    "score_route": 56.70597594499273
+                },
+                "status": "Failed - Agent got blocked"
+            },
+            {
+                "index": 7,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [
+                        "Agent collided against object with type=walker.pedestrian.0022 and id=873 at (x=586.907, y=-20.513, z=0.001)"
+                    ],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.ford.ambulance and id=1024 at (x=-5.416, y=-18.406, z=0.002)"
+                    ],
+                    "outside_route_lanes": [],
+                    "red_light": [],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": []
+                },
+                "meta": {
+                    "duration_game": 588.6000087708235,
+                    "duration_system": 2515.2063372135162,
+                    "route_length": 2525.3787036696876
+                },
+                "route_id": "RouteScenario_47",
+                "scores": {
+                    "score_composed": 30.0,
+                    "score_penalty": 0.3,
+                    "score_route": 100.0
+                },
+                "status": "Completed"
+            },
+            {
+                "index": 8,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [
+                        "Agent collided against object with type=walker.pedestrian.0026 and id=1253 at (x=185.309, y=241.09, z=0.002)",
+                        "Agent collided against object with type=walker.pedestrian.0029 and id=1182 at (x=662.37, y=68.95, z=0.002)",
+                        "Agent collided against object with type=walker.pedestrian.0049 and id=1180 at (x=662.377, y=65.763, z=-0.0)",
+                        "Agent collided against object with type=walker.pedestrian.0011 and id=1269 at (x=487.607, y=-13.962, z=0.002)",
+                        "Agent collided against object with type=walker.pedestrian.0045 and id=1228 at (x=272.209, y=-13.429, z=0.002)",
+                        "Agent collided against object with type=walker.pedestrian.0001 and id=1197 at (x=164.8, y=-16.556, z=0.002)"
+                    ],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.mitsubishi.fusorosa and id=1380 at (x=661.497, y=151.088, z=0.002)"
+                    ],
+                    "outside_route_lanes": [],
+                    "red_light": [],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": []
+                },
+                "meta": {
+                    "duration_game": 526.6500078476965,
+                    "duration_system": 2278.274576663971,
+                    "route_length": 2270.9300434106335
+                },
+                "route_id": "RouteScenario_48",
+                "scores": {
+                    "score_composed": 0.9375,
+                    "score_penalty": 0.009375,
+                    "score_route": 100.0
+                },
+                "status": "Completed"
+            },
+            {
+                "index": 9,
+                "infractions": {
+                    "collisions_layout": [],
+                    "collisions_pedestrian": [
+                        "Agent collided against object with type=walker.pedestrian.0031 and id=1568 at (x=-359.961, y=81.795, z=0.002)"
+                    ],
+                    "collisions_vehicle": [
+                        "Agent collided against object with type=vehicle.micro.microlino and id=1583 at (x=132.866, y=-15.388, z=0.002)"
+                    ],
+                    "outside_route_lanes": [],
+                    "red_light": [],
+                    "route_dev": [],
+                    "route_timeout": [],
+                    "stop_infraction": [],
+                    "vehicle_blocked": []
+                },
+                "meta": {
+                    "duration_game": 241.35000359639525,
+                    "duration_system": 998.2824695110321,
+                    "route_length": 1329.746462506433
+                },
+                "route_id": "RouteScenario_49",
+                "scores": {
+                    "score_composed": 30.0,
+                    "score_penalty": 0.3,
+                    "score_route": 100.0
+                },
+                "status": "Completed"
+            }
+        ]
+    },
+    "eligible": true,
+    "entry_status": "Finished with agent errors",
+    "labels": [
+        "Avg. driving score",
+        "Avg. route completion",
+        "Avg. infraction penalty",
+        "Collisions with pedestrians",
+        "Collisions with vehicles",
+        "Collisions with layout",
+        "Red lights infractions",
+        "Stop sign infractions",
+        "Off-road infractions",
+        "Route deviations",
+        "Route timeouts",
+        "Agent blocked"
+    ],
+    "sensors": [
+        "carla_camera",
+        "carla_camera",
+        "carla_camera",
+        "carla_camera",
+        "carla_camera",
+        "carla_camera",
+        "carla_camera",
+        "carla_camera",
+        "carla_camera",
+        "carla_camera",
+        "carla_camera",
+        "carla_camera",
+        "carla_lidar",
+        "carla_lidar",
+        "carla_imu",
+        "carla_gnss",
+        "carla_speedometer",
+        "carla_camera"
+    ],
+    "values": [
+        "32.275",
+        "95.671",
+        "0.328",
+        "0.096",
+        "0.040",
+        "0.000",
+        "0.000",
+        "0.000",
+        "0.000",
+        "0.000",
+        "0.000",
+        "0.006"
+    ]
+}
